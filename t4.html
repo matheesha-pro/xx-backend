@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to right, #ece9e6, #ffffff);
+        }
+
+        #a1{
+            height: auto;
+            width: 90%;
+            margin: 50px auto;
+            display: flex;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        #a2{
+            flex: 3;
+            padding: 30px;
+            background: #ffffff;
+        }
+
+        #a3{
+            flex: 1;
+            padding: 30px;
+            background: #2c3e50;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        #a2 pre{
+            font-size: 16px;
+            line-height: 1.6;
+            white-space: pre-wrap;
+        }
+
+        #a3 label{
+            font-size: 15px;
+        }
+
+        #a3 a{
+            color: #1abc9c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        #a3 a:hover{
+            text-decoration: underline;
+        }
+
+        /* WhatsApp & Chat button style */
+        #a3 a[onclick]{
+            display: inline-block;
+            padding: 8px 12px;
+            border-radius: 5px;
+            background: #25D366;
+            color: white !important;
+            transition: 0.3s;
+        }
+
+        #a3 a[onclick]:hover{
+            background: #1ebe5d;
+            transform: scale(1.05);
+        }
+
+        /* Responsive */
+        @media(max-width: 900px){
+            #a1{
+                flex-direction: column;
+            }
+
+            #a2, #a3{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="a1">
+    <div id="a2">
+        <pre>
+Contact Us
+Reach us for any of the following matters, we reply each and every calls,
+messages, emails, everything
+
+i.   Passengers
+Looking for bus ticket booking and reservation in Sri Lanka. You are at the right place
+
+ii.   Bus operators
+Increase your bus ticket booking sales enabling more visibility? Contact us to add your 
+bus into our online platform
+
+iii.  Travel agents
+Willing to earn money being bus booking agent? Contact us to register yourself
+
+iv.   Bus Booking Startups in other countries
+Interested in our bus booking management software? Buy now from us with full fledged
+features and kickstart business immediately without wasting time in developing software
+        </pre>
+    </div>
+
+    <div id="a3">
+        <label>📞 Phone number : 0714588965</label>
+        <label>📧 Email : <a href="#">ceylonExpress@.com</a></label>
+        <label>💬 Message :  <a href="https://app.blackbox.ai/" >Chat with us</a></label>
+        <label>📱 Whatsapp : <a href="#" onclick="openWhatsApp()">Whatsapp with us</a></label>
+    </div>
+</div>
+
+<script>
+function openWhatsApp() {
+    let phoneNumber = "94711449643"; 
+    let message = "Hello, I need help!";
+
+    let url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+    window.open(url);
+}
+</script>
+
+</body>
+</html>

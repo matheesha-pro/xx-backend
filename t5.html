@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="t5.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <title>Document</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <h1>Please select seats you want places</h1>
+    
+    <form action="http://localhost:1000/sub" method="POST">
+
+        <div id="d1">
+            <div id="d2">
+                <div id="d3">
+                    <i  class="fa-solid fa-couch seat" data-id="1"></i>
+                    <i class="fa-solid fa-couch seat" data-id="2"></i>
+                </div>
+                <div id="d4">
+                    <i class="fa-solid fa-couch seat" data-id="3"></i>
+                    <i class="fa-solid fa-couch seat" data-id="4"></i>
+                    <i class="fa-solid fa-couch seat" data-id="5"></i>
+                </div>
+            </div>
+            <div id="d2">
+                <div id="d3">
+                    <i class="fa-solid fa-couch seat" data-id="6"></i>
+                    <i class="fa-solid fa-couch seat" data-id="7"></i>
+                </div>
+                <div id="d4">
+                <i class="fa-solid fa-couch seat" data-id="8"></i>
+                <i class="fa-solid fa-couch seat" data-id="9"></i>
+                <i class="fa-solid fa-couch seat" data-id="10"></i>
+            </div>
+        </div>
+        <div id="d2">
+            <div id="d3">
+                <i class="fa-solid fa-couch seat" data-id="11"></i>
+                <i class="fa-solid fa-couch seat"data-id="12"></i>
+            </div>
+            <div id="d4">
+                <i class="fa-solid fa-couch seat"data-id="13"></i>
+                <i class="fa-solid fa-couch seat"data-id="14"></i>
+                <i class="fa-solid fa-couch seat"data-id="15"></i>
+            </div>
+        </div>
+        <div id="d2">
+            <div id="d3">
+                <i class="fa-solid fa-couch seat"data-id="16"></i>
+                <i class="fa-solid fa-couch seat"data-id="17"></i>
+            </div>
+            <div id="d4">
+                <i class="fa-solid fa-couch seat"data-id="18"></i>
+                <i class="fa-solid fa-couch seat"data-id="19"></i>
+                <i class="fa-solid fa-couch seat"data-id="20"></i>
+            </div>
+        </div>
+        <div id="d2">
+            <div id="d3">
+                <i class="fa-solid fa-couch seat"data-id="21"></i>
+                <i class="fa-solid fa-couch seat"data-id="22"></i>
+            </div>
+            <div id="d4">
+                <i class="fa-solid fa-couch seat"data-id="23"></i>
+                <i class="fa-solid fa-couch seat"data-id="24"></i>
+                <i class="fa-solid fa-couch seat"data-id="25"></i>
+            </div>
+        </div>
+        <div id="d2">
+            <div id="d3">
+                <i class="fa-solid fa-couch seat"data-id="26"></i>
+                <i class="fa-solid fa-couch seat"data-id="27"></i>
+            </div>
+            <div id="d4">
+                <i class="fa-solid fa-couch seat"data-id="28"></i>
+                <i class="fa-solid fa-couch seat"data-id="29"></i>
+                <i class="fa-solid fa-couch seat"data-id="30"></i>
+            </div>
+        </div>
+        <div id="d2">
+            <div id="d3">
+                <i class="fa-solid fa-couch seat"data-id="31"></i>
+                <i class="fa-solid fa-couch seat"data-id="32"></i>
+            </div>
+            <div id="d4">
+                <i class="fa-solid fa-couch seat"data-id="33"></i>
+                <i class="fa-solid fa-couch seat"data-id="34"></i>
+                <i class="fa-solid fa-couch seat"data-id="35"></i>
+            </div>
+        </div>
+        <div id="d2">
+            <div id="d3">
+                <i class="fa-solid fa-couch seat" data-id="36"></i>
+                <i class="fa-solid fa-couch seat" data-id="37"></i>
+            </div>
+            <div id="d4">
+                <i class="fa-solid fa-couch seat"data-id="38"></i>
+                <i class="fa-solid fa-couch seat"data-id="39"></i>
+                <i class="fa-solid fa-couch seat"data-id="40"></i>
+            </div>
+        </div>
+        <div id="d2">
+             <div id="d3">
+                <i class="fa-solid fa-couch seat"data-id="41"></i>
+                <i class="fa-solid fa-couch seat"data-id="42"></i>
+            </div>
+            <div id="d4">
+                <i class="fa-solid fa-couch seat"data-id="43"></i>
+                <i class="fa-solid fa-couch seat"data-id="44"></i>
+                <i class="fa-solid fa-couch seat"data-id="45"></i>
+            </div>
+        </div>
+        <div id="d2">
+            <div id="d5">
+                <i class="fa-solid fa-couch seat"data-id="46"></i>
+                <i class="fa-solid fa-couch seat"data-id="47"></i>
+                <i class="fa-solid fa-couch seat"data-id="48"></i>
+                <i class="fa-solid fa-couch seat"data-id="49"></i>
+                <i class="fa-solid fa-couch seat"data-id="50"></i>
+                
+            </div>
+        </div>
+        <p>you have booked number of seats are:</p>
+        <textarea placeholder="."name="ff" id="ff"></textarea>
+        <script>
+            let t = document.querySelectorAll('.seat');
+            let z=0;
+            t.forEach(seat => {
+                seat.addEventListener("click", function() {
+                    
+                    if (seat.style.color === "red") {
+                        seat.style.color = "black";
+                        z=z-1;
+                        
+                    } else {
+                        seat.style.color = "red";
+                        z=z+1;
+                        
+                    }
+
+                    document.getElementById("ff").value=z;
+                    
+                });
+
+            });
+            
+            </script><br><br>
+            <input type="text" id="f" name="ty" value="semi luxury service" placeholder="." readonly><br>
+        <input type="submit" id="c" value="get seats" >
+    </form>
+    
+    </body>
+    </html>

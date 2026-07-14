@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ Menu</title>
+
+<style>
+    body{
+        background-color: rgb(182, 184, 181);
+    }
+#x,#xx,#xxx,#xc{
+
+    width:1400px;
+    padding:10px;
+    cursor: pointer;
+    font-size:20px;
+    background-color: #e4e0e0;
+    font-family:  Arial;
+    
+
+}
+#x:hover{
+    color:green;
+    transition:1s;
+}
+#xx:hover{
+     color:green;
+    transition:1s;
+}
+#xxx:hover{
+     color:green;
+    transition:1s;
+}
+#xc:hover{
+     color:green;
+    transition:1s;
+}
+.hide{
+    display:none;
+}
+
+
+#menu,#yz,#yy,#yx{
+    width:800px;
+    padding:10px;
+    margin-top:5px;
+    transition: 0.3s;
+}
+h1:hover{
+    transform:scale(1.007);
+    transition:2s;
+}
+pre{
+    font-family: Times New Roman;
+    font-size: medium;
+}
+label{
+    font-size:30px ;
+    color:rgb(99, 103, 103);
+    text-align: center;
+    padding-left: 400px;
+}
+</style>
+</head>
+
+<body>
+    <label>FAQ - Frequently Asked Questions</label>
+
+<h1 id="x">Booking and Tickets</h1>
+
+<div id="menu" class="hide">
+<pre>
+How do I book a bus ticket online?
+
+You can book from our website or mobile apps by selecting your departure and destination points, journey date, 
+preferred bus, and seat.
+
+Can I book tickets for someone else?
+Yes, you can book tickets for friends, family, or colleagues.
+
+Can I book tickets on the same day of travel?
+Yes, if seats are available.
+
+Do I need an account?
+No, but app ekata account one.
+
+Can I change booking?
+Cancel karala rebook karanna puluwan.
+
+Can I select seats?
+Ow, seat select karanna puluwan.
+
+Lose ticket?
+Customer care contact karanna.
+
+How receive ticket?
+Email + SMS.
+
+Print karanna puluwanda?
+Optional, phone ekata pennanna puluwan.
+
+Change boarding place?
+App eken change karanna puluwan.
+</pre>
+</div>
+
+<h1 id="xx">Payments and Safety</h1>
+
+<div id="yz" class="hide">
+<pre>
+What payment methods are accepted?
+
+We accept credit and debit cards. Bank transfers also possible.
+
+Is it safe?
+
+Yes, secure payment gateway.
+
+How is data protected?
+
+Your data is protected and only shared with bus operators.
+</pre>
+</div>
+
+<h1 id="xxx">Customer Support and Feedback</h1>
+
+<div id="yy" class="hide">
+<pre>
+How can I contact support?
+
+Hotline or email.
+
+What if booking issue?
+
+Contact support with screenshots.
+
+Operating hours?
+
+7am – 6pm daily.
+
+Feedback?
+
+Via hotline or email.
+</pre>
+</div>
+<h1 id="xc">Cancelation and Refund</h1>
+<div id="yx">
+    <pre>
+How do I cancel my booking, and will I receive a refund?
+You can cancel your booking through our website or mobile app. Refunds are issued based on the bus 
+operator's cancellation policy, which is displayed during the booking process. If eligible, the refund will be
+ processed to your bank account within 7 working days.
+What is your refund policy and are there any fees?
+Refunds are processed according to the specific cancellation policy of the bus operator. Some fees may apply, 
+which are outlined when you make your booking. There are no additional fees for processing refunds.
+How will I receive my refund, and can I use it for another booking?
+Refunds can be transferred to any bank account in Sri Lanka or kept in your wallet for future bookings. If
+ you choose to reuse the refund, the amount will be credited to your wallet during the cancellation process.
+What if I only need to cancel part of my trip or the bus is canceled by the operator?
+If you cancel only part of your trip, a partial refund will be issued. If the bus service is canceled by the 
+operator, you’ll receive a full refund or you can choose to keep the amount in your wallet for another booking.
+What happens if I miss the bus or change my mind about the trip?
+Unfortunately, no refund can be issued if you miss the bus due to your own fault. However, if you change your 
+mind and cancel within the allowed time frame, you’ll receive a refund based on the bus operator's policy.
+What should I do if I haven’t received my refund?
+If you haven’t received your refund within 7 working days, please contact our customer support via email or 
+hotline for assistance.
+    </pre>
+</div>
+
+<script>
+document.getElementById("x").addEventListener("click", function(){
+    document.getElementById("menu").classList.toggle("hide");
+});
+
+document.getElementById("xx").addEventListener("click", function(){
+    document.getElementById("yz").classList.toggle("hide");
+});
+
+document.getElementById("xxx").addEventListener("click", function(){
+    document.getElementById("yy").classList.toggle("hide");
+});
+document.getElementById("xc").addEventListener("click",function(){
+    document.getElementById("yx").classList.toggle("hide");
+})
+</script>
+
+</body>
+</html>

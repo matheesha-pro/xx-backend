@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="no.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Document</title>
+
+</head>
+<body>
+    <h1>features</h1>
+    
+    <div id="q2">
+        <div id="q1">Non AC/AC</div>
+        <div id="q1">full time camera system</div>
+        <div id="q1">safe travel</div>
+    </div>
+    <div id="q3">
+        <div id="q1">comfortable seating</div>
+        <div id="q1">Low ticket prices</div>
+        <div id="q1">fast travel</div>
+    </div>
+ 
+    <form action="/normal" method="POST">
+        <div id="db">
+        <div id="db1">
+            <select id="s1" name="s1">
+        <option value="BADULLA">BADULLA</option>
+        <option value="COLOMBO">COLOMBO</option>
+        <option value="JAFFNA">JAFFNA</option>
+        <option value="MATARA">MATARA</option>
+        <option value="TRINCOMALEE">TRINCOMALEE</option>
+        <option value="VAVNIYA">VAVNIYA</option>
+        <option value="KANDY">KANDY</option>
+        <option value="MONARAGALA">MONARAGALA</option>
+        <option value="MANNAR">MANNAR</option>
+        <option value="KALMUNAE">KALMUNAE</option>
+    </select>
+        </div>
+        <span>To</span>
+        <div id="db2">
+            <select id="s2" name="s2">
+        <option value="BADULLA">BADULLA</option>
+        <option value="COLOMBO">COLOMBO</option>
+        <option value="JAFFNA">JAFFNA</option>
+        <option value="MATARA">MATARA</option>
+        <option value="TRINCOMALEE">TRINCOMALEE</option>
+        <option value="VAVNIYA">VAVNIYA</option>
+        <option value="KANDY">KANDY</option>
+        <option value="MONARAGALA">MONARAGALA</option>
+        <option value="MANNAR">MANNAR</option>
+        <option value="KALMUNAE">KALMUNAE</option>
+            </select>
+            <button id="b1"onclick=search()>Find Buses</button>
+            
+        </div>
+    </div>
+    <label id="l1"><b>search buses</b></label>
+</div>
+        <table>
+            <tr>
+                <th><label>NAME</label></th>
+                <th><input placeholder="." type="text" id="n1"name="n1" required></th>
+            </tr>
+            <tr>
+                <th><label>Date</label></th>
+                <th><input placeholder="."type="date"id="n1" name="n2" required></th>
+            </tr>
+            <tr>
+                <th><label>Time</label></th>
+                <th><input placeholder="."type="time"id="n1" name="n3" required></th>
+            </tr>
+            <tr>
+                <th><label>Address</label></th>
+                <th><input type="text"placeholder="."id="n1" name="n4" required></th>
+            </tr>
+            
+        </table>
+        <input type="submit" id="n5"placeholder="." style="margin-left:565px" value="BOOK">
+     
+      
+    </form>
+    
+ <div class="slider">
+    <div class="slides">
+        <img src="i10.png"alt="b">
+        <img src="i2.webp" alt="b">
+        <img src="i3.jpg" alt="b">
+        <img src="i4.jpg" alt="b">
+        <img src="i5.jpg" alt="b">
+        <img src="i6.jpg" alt="b">
+        <img src="i7.jpg" alt="b">
+        <img src="i8.jpg" alt="b">
+        <img src="i9.png" alt="b">
+        <img src="i10.png" alt="b">
+    </div>
+</div>
+    
+    <p id="x">Travel to</p> <p id="hh">Badulla</p>
+    <script>
+        
+            var d=["BADULLA","COLOMBO","JAFFNA","MATARA","TRINCOMALEE","VAVNIYA","KANDY","MONARAGALA","MANNAR","KALMUNAE"];
+            let v=document.getElementById("hh").innerHTML;
+            let i=0;
+           function fun(){
+                document.getElementById("hh").innerHTML=d[i];
+                i++;
+                if(i>=d.length){
+                    i=0;
+                }
+           }
+           setInterval(fun,1500);
+
+           function search(){
+                let z=document.getElementById('s1').value;
+                let x=document.getElementById('s2').value;
+                if(z==='BADULLA' && x==='COLOMBO'){
+                    document.getElementById('l1').innerHTML='From badulla:6.30a.m , 10.15a.m. ,From Colombo:4.00p.m. , 8.30p.m.';
+                }else if(z==='JAFFNA'&&x==='COLOMBO'){
+                    document.getElementById('l1').innerHTML='From jaffna:6.30a.m , 11.10a.m. ,From Colombo:1.00p.m. , 10.30p.m.';
+                }else if(z==='MATARA'&&x==='COLOMBO'){
+                        document.getElementById('l1').innerHTML="From Matara:8.30a.m , 11.15a.m. ,From Colombo:4.00p.m. , 8.30p.m.";
+                }else if(z==='TRINCOMALEE'&&x==='COLOMBO'){
+                        document.getElementById('l1').innerHTML="From Trincommale:2.30a.m , 4.15a.m. ,From Colombo:2.00p.m. , 8.40p.m.";
+                }else if(z==='VAVNIYA'&&x==='COLOMBO'){
+                        document.getElementById('l1').innerHTML="From Vavniya:6.30a.m , 1.45a.m. ,From Colombo:2.00p.m. , 10.40p.m.";
+                }else if(z==='KANDY'&&x==='COLOMBO'){
+                        document.getElementById('l1').innerHTML="From Kandy:6.30a.m , 10.15a.m. ,From Colombo:2.45p.m. , 11.30p.m.";
+                }else if(z==='MONARAGALA'&&x==='COLOMBO'){
+                        document.getElementById('l1').innerHTML="From Monaragala:7.30a.m , 9.55a.m. ,From Colombo:2.30p.m. , 1.30a.m.";
+                }else if(z==='MANNAR'&&x==='COLOMBO'){
+                        document.getElementById('l1').innerHTML="From Mannar:6.30a.m , 10.15a.m. ,From Colombo:4.00p.m. , 8.30p.m.";
+                }else if(z==='KALMUNAE'&&x==='COLOMBO'){
+                        document.getElementById('l1').innerHTML="From Kalmunae:6.30a.m , 10.15a.m. ,From Colombo:4.00p.m. , 8.30p.m.";
+                }else if(z==='BADULLA'&&x==='JAFFNA'){
+                        document.getElementById('l1').innerHTML="From Badulla:6.30a.m , 1.15a.m. ,From Colombo:5.00p.m. , 7.40p.m.";
+                }else if(z==='MANNAR'&&x==='JAFFNA'){
+                        document.getElementById('l1').innerHTML="From Mannar:6.40a.m , 10.15a.m. ,From Colombo:8.00p.m. , 8.30p.m.";
+                }else if(z==='MATARA'&&x==='TRINCOMALEE'){
+                        document.getElementById('l1').innerHTML="From badulla:10.30a.m , 10.15a.m. ,From Colombo:8.30p.m. , 8.30p.m.";
+                }else{
+                        document.getElementById('l1').innerHTML="No buses found!";
+                }
+           }
+           let data=localStorage.getItem("email");
+           let attache=document.getElementById('b9').value=data;
+           function p1(){
+                document.getElementById('openpopup').style.display='block';
+           }
+           function closewindow(){
+                document.getElementById('openpopup').style.display='none';
+           }
+           function x(){
+                let t1=document.getElementById('b8').value;
+                let t2=document.getElementById('b9').value;
+                let t3=document.getElementById('b10').value;
+
+                alert("payement succesful!");
+                closewindow();
+           }
+    </script>
+    <h2>payment methods</h2>
+    <div id="dd">
+        <i onclick="p1()" id="w1" class="fa-brands fa-cc-mastercard"></i>
+        <i onclick="p1()" id="w1"  class="fa-brands fa-cc-visa"></i>
+        <i onclick="p1()" id="w1" class="fa-brands fa-cc-jcb"></i>
+        <i onclick="p1()" id="w1" class="fa-solid fa-credit-card"></i>
+        <i onclick="p1()" id="w1" class="fa-brands fa-google-wallet"></i>
+    </div>
+    <div id="openpopup">
+        
+        <div id="open">
+    
+            <input type="password"id='b8' placeholder="card number" maxlength="15"required><br>
+            <input type="email" id="b9" name="b9" placeholder="email" required readonly><br>
+            <input type="number" id="b10" placeholder="mobilenumber"><br>
+            <!--this is pay button-->
+           <a href="/download"><input type="button" onclick="x()" value="pay and download ticket"></a> 
+            <input type="button" id="b7" onclick="closewindow()" value="close"><br>
+        </div>
+    </div>
+ <div class="rating-css">
+    <div>Please rate us our service</div>
+      <input type="radio" placeholder="." name="rating1" id="rating6">
+    <label for="rating6" class="fa fa-star"></label>
+    <input type="radio" placeholder="." name="rating1" id="rating5">
+    <label for="rating5" class="fa fa-star"></label>
+      <input type="radio" placeholder="." name="rating1" id="rating4">
+    <label for="rating4" class="fa fa-star"></label>
+      <input type="radio" placeholder="." name="rating1" id="rating3">
+    <label for="rating3" class="fa fa-star"></label>
+      <input type="radio" placeholder="." name="rating1" id="rating2">
+    <label for="rating2" class="fa fa-star"></label>
+      <input type="radio" placeholder="." name="rating1" id="rating1">
+    <label for="rating1" class="fa fa-star"></label>
+ </div>
+    <div id="d5">
+        <h1>ABOUT US</h1>
+        <p>CeylonExpress.lk</p>
+        <a href="t2.html">FAQ</a>
+        <a href="t4.html">contact us</a>
+        <a href="t3.html">Privacy</a>
+        <a href="t1.html">Terms and conditions</a>
+
+    </div>
+    <script src="https://astra.wati.io/widget/astra.js" id="f7272291-81d9-4015-a46f-8e131eb0ba83" data-mode="widget" data-from="instruction" defer></script>
+</body>
+</html>

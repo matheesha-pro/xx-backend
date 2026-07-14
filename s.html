@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <title>Bus Booking</title>
+
+    <style>
+
+        body{
+            margin:0;
+            padding:0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #b0c987, #2a5298);
+            color:white;
+            text-align:center;
+        }
+
+        .container{
+            padding:40px;
+        }
+
+        h1{
+            font-size:32px;
+            margin-bottom:20px;
+        }
+
+        p{
+            max-width:800px;
+            margin:auto;
+            line-height:1.6;
+            font-size:16px;
+            color:#e0e0e0;
+        }
+
+        #dd{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            margin-top:50px;
+            flex-wrap:wrap;
+        }
+
+        button{
+            border:none;
+            height:55px;
+            width:200px;
+            border-radius:12px;
+            font-size:14px;
+            font-weight:500;
+            cursor:pointer;
+            transition: all 0.3s ease;
+            box-shadow:0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        /* 🔵 Semi Luxury */
+        .semi{
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color:white;
+        }
+
+        /* 🟢 Luxury */
+        .luxury{
+            background: linear-gradient(135deg, #38ef7d, #11998e);
+            color:white;
+        }
+
+        /* 🟡 Normal */
+        .normal{
+            background: linear-gradient(135deg, #fddb92, #fbb034);
+            color:black;
+        }
+
+        button:hover{
+            transform: scale(1.1);
+            filter: brightness(1.1);
+        }
+
+        button:active{
+            transform: scale(0.95);
+        }
+       
+        
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚌 Bus Booking Made Easy & Efficient</h1>
+
+    <p>
+        Plan your journey, reserve bus seats, and reach your destination easily.
+        We provide a full online platform to buy and sell bus tickets.
+        Get confirmation via SMS and avoid long queues.
+        Enjoy a smooth and comfortable journey!
+    </p>
+  
+    <div id="dd">
+       
+        <button class="semi" onclick="window.location.href='t5.html'">
+            SEMI LUXURY SERVICE
+        </button>
+
+        <button class="luxury" onclick="window.location.href='t6.html'">
+            LUXURY SERVICE
+        </button>
+
+        <button class="normal" onclick="window.location.href='t7.html'">
+            NORMAL SERVICE
+        </button>
+       
+</div>
+
+</div>
+
+</body>
+</html>
