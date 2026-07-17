@@ -1,9 +1,0 @@
-************************
-     CEYLON EXPRESS
-Date: 2026-05-26
-Time: 20:30
-Service type:  luxury service
-From: MANNAR To JAFFNA
-price: Rs.1300.00 
-Contact No: 0714588965
-************************

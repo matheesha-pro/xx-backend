@@ -22,11 +22,11 @@ app.get('/',(req,res)=>{
     res.sendFile(path.join(__dirname,'b.html'));
 })
   const con=createConnection({
-    host:'localhost',
-    user:'root',
-    password:'',
-    port:3306,
-    database:'details',
+    host: process.env.DB_HOST,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    port: process.env.DB_PORT,
+    database: process.env.DB_NAME_1,
 })
 
 app.post('/submit',(req,res)=>{
